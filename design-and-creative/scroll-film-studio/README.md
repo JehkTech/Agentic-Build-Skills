@@ -1,8 +1,8 @@
 # Scroll-Film Studio (the website skill from the Kimi K3 video)
 
 **Naming, so there is no confusion:** the video calls this the "Kimi K3 website skill".
-The folder inside this zip is called `scroll-film-studio`. They are the same thing.
-There is no second download, and nothing here is paywalled. This zip is the full skill.
+The folder in this repo is called `scroll-film-studio`. They are the same thing.
+There is no second download, and nothing here is paywalled. This folder is the full skill.
 
 It builds scroll-film websites: the whole page is one continuous cinematic shot that
 scrubs as the visitor scrolls.
@@ -13,10 +13,10 @@ scrubs as the visitor scrolls.
 
 ### Claude Code (recommended, this is what the video uses)
 
-Unzip, then put the `scroll-film-studio` folder inside your skills folder:
+From the repo root, copy the `scroll-film-studio` folder into your skills folder:
 
 ```bash
-mkdir -p ~/.claude/skills && cp -R scroll-film-studio ~/.claude/skills/
+mkdir -p ~/.claude/skills && cp -R design-and-creative/scroll-film-studio ~/.claude/skills/
 ```
 
 The path must end up exactly like this:
@@ -31,11 +31,12 @@ installed, and the steps below will not work.
 
 ### Claude.ai (web or desktop app)
 
-Settings, then Capabilities, then Skills, then upload this zip there.
+Settings, then Capabilities, then Skills, then upload a zip of the
+`scroll-film-studio` folder there.
 
-Do **not** just drag the zip into a chat window. Claude will read it as a document
-and improvise its own answer instead of running the skill. That is the single most
-common reason people report "it asked me completely different questions".
+Do **not** just drag the folder or zip into a chat window. Claude will read it as a
+document and improvise its own answer instead of running the skill. That is the
+single most common reason people report "it asked me completely different questions".
 
 ---
 

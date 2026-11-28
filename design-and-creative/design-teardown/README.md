@@ -14,11 +14,11 @@ Point it at a site you admire and your own. It measures both from live computed 
 
 ## Install
 
-Unzip it, then copy the skill folder into your skills directory:
+From the repo root, copy the skill folder into your skills directory:
 
 ```bash
-unzip design-teardown-skill.zip
-cp -r design-teardown-skill/design-teardown ~/.claude/skills/
+mkdir -p ~/.claude/skills
+cp -r design-and-creative/design-teardown ~/.claude/skills/
 ```
 
 Confirm it landed in the right place:
