@@ -14,6 +14,7 @@ for arg in "$@"; do
       printf 'Usage: wipeai [--dry-run]\n'
       printf '  --dry-run   list targets without changing anything\n'
       printf 'Env: SHRED_PASSES=2  KEEP_SHELL_HISTORY=0\n'
+      printf 'Platform: Ubuntu 26.04 (GNOME); fixed $HOME paths, no auto-discovery\n'
       exit 0
       ;;
     *)
