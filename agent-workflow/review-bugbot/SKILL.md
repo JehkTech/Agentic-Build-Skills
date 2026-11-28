@@ -1,6 +1,7 @@
 ---
 name: review-bugbot
-description: Review code changes with Bugbot subagent.
+description: >-
+  [agent-workflow] Review code changes with Bugbot subagent.
 ---
 # Review Bugbot
 

@@ -1,7 +1,7 @@
 ---
 name: portal-push-report
 description: >-
-  Explain, locate, or manually regenerate CI-triggered markdown reports across two sibling E2E
+  [testing-and-quality] Explain, locate, or manually regenerate CI-triggered markdown reports across two sibling E2E
   repos — the pr-report/push-report workflows, each repo's nightly, each repo's own reports/
   folder, the shared naming convention, and how to read or re-run the report generator locally.
   Use when the user asks about push/PR/smoke/nightly reports, wants the latest report

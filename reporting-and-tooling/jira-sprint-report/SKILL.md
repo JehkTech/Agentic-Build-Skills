@@ -1,6 +1,6 @@
 ---
 name: jira-sprint-report
-description: "Generates a daily Jira sprint status report for a personal assistant (PA) workflow — pulls the current sprint's issues, sorts QA Testing and In Progress items by priority then due date with full detail (no assignee names), and rolls up To-Do items into counts only. Outputs a markdown report and a professional Word (.docx) doc, and can email both to configured recipients. Use this whenever the user asks for a sprint status report, daily standup report, 'what's in QA/in progress/to-do', a Jira PA report, or wants this run on a recurring schedule (e.g. 'every weekday at 8am')."
+description: "[reporting-and-tooling] Generates a daily Jira sprint status report for a personal assistant (PA) workflow — pulls the current sprint's issues, sorts QA Testing and In Progress items by priority then due date with full detail (no assignee names), and rolls up To-Do items into counts only. Outputs a markdown report and a professional Word (.docx) doc, and can email both to configured recipients. Use this whenever the user asks for a sprint status report, daily standup report, 'what's in QA/in progress/to-do', a Jira PA report, or wants this run on a recurring schedule (e.g. 'every weekday at 8am')."
 ---
 
 # Jira Sprint Report (PA workflow)

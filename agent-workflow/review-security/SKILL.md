@@ -1,6 +1,7 @@
 ---
 name: review-security
-description: Review code changes with Security Review subagent.
+description: >-
+  [agent-workflow] Review code changes with Security Review subagent.
 ---
 # Review Security
 

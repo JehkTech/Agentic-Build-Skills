@@ -1,7 +1,7 @@
 ---
 name: discovering-gcp-data-assets
 description: |
-  Finds and inspects data assets within Google Cloud.
+  [data-analytics] Finds and inspects data assets within Google Cloud.
   Relevant when any of the following conditions are true:
     1. The user request involves finding, exploring, or inspecting data assets
        in Google Cloud, such as:

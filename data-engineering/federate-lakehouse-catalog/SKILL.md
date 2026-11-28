@@ -1,6 +1,6 @@
 ---
 name: federate-lakehouse-catalog
-description: 'Sets up Google Cloud Lakehouse federated catalogs to remote Iceberg
+description: '[data-engineering] Sets up Google Cloud Lakehouse federated catalogs to remote Iceberg
   REST Catalogs. Currently supported catalogs: Databricks Unity, AWS Glue. Supported
   clouds hosting those catalogs: GCP, AWS. The primary use case is connecting to remote
   data to query it from GCP engines (BigQuery, Spark). Examples of when to use this:

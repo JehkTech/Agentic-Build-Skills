@@ -1,7 +1,7 @@
 ---
 name: scroll-film-studio
 description: >-
-  Build a genuinely beautiful animated scroll-film website — the whole page is one
+  [design-and-creative] Build a genuinely beautiful animated scroll-film website — the whole page is one
   continuous cinematic shot that plays as the visitor scrolls. Runs a short interview,
   pitches 2-3 named concepts, art-directs the world, then builds it from scratch.
   Two lanes: free pure-code GSAP/Lenis motion (zero setup, works for anyone), or a

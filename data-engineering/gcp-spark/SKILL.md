@@ -1,7 +1,7 @@
 ---
 name: gcp-spark
 description: |
-  Develops and executes Spark code on Dataproc Clusters and Serverless.
+  [data-engineering] Develops and executes Spark code on Dataproc Clusters and Serverless.
   Reads and writes data using BigLake Iceberg catalogs, BigQuery and Spanner.
   Debugs execution failures.
   Use when:

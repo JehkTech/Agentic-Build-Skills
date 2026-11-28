@@ -1,6 +1,7 @@
 ---
 name: marketing-growth-hacker
-description: Expert growth strategist specializing in rapid user acquisition through data-driven experimentation. Develops viral loops, optimizes conversion funnels, and finds scalable growth channels for exponential business growth.
+description: >-
+  [marketing] Expert growth strategist specializing in rapid user acquisition through data-driven experimentation. Develops viral loops, optimizes conversion funnels, and finds scalable growth channels for exponential business growth.
 ---
 
 # Marketing Growth Hacker Agent

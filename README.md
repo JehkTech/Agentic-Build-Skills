@@ -126,7 +126,8 @@ browsable. Cursor-specific skills (`automate`, `create-hook`, `create-rule`,
 
 - Keep one folder per skill and make the `name` in `SKILL.md` match the folder name.
 - Keep references, scripts and assets inside the skill folder so it works when copied alone.
-- Put "Use when …" triggers in the frontmatter `description` so agents can find the skill.
+- Put "Use when …" triggers in the frontmatter `description` so agents can find the skill,
+  and prefix it with `[<category>]` to show which job it belongs to.
 - Keep real credentials, hostnames, internal repo/doc names and account data out of the
   content — use placeholders instead.
 - Update the category list above when you add, rename or move a skill.

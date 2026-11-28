@@ -1,7 +1,7 @@
 ---
 name: playwright-e2e-testing
 description: >-
-  Guidance for executing, debugging, and extending a Playwright E2E suite that drives several
+  [testing-and-quality] Guidance for executing, debugging, and extending a Playwright E2E suite that drives several
   portals/apps across multiple environments (e.g. stage/demo). Defines agentic procedures,
   failure analysis, and env configuration. Use when asked to run, debug, or extend browser E2E
   tests in such a suite.

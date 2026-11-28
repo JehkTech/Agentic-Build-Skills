@@ -1,7 +1,7 @@
 ---
 name: queue
 description: >-
-  Runs an entire software lifecycle end-to-end with a team of specialist subagents under one leader.
+  [agent-workflow] Runs an entire software lifecycle end-to-end with a team of specialist subagents under one leader.
   Invoke this whenever the user wants to build, develop, extend, maintain, review, document, or ship a
   system from an idea (or an existing repo) all the way to a production-ready release — e.g. "/queue build
   me X", "run the SDLC pipeline", "orchestrate agents to build and ship this", "take this app from dev to

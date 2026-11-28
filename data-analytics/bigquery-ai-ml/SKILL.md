@@ -1,9 +1,7 @@
 ---
 name: bigquery-ai-ml
-description: Leverages BigQuery's built-in machine learning and GenAI capabilities
-  for advanced data analytics. Use when you need to write SQL queries that perform
-  time-series forecasting, detect outliers, find key drivers, or leverage generative
-  AI capabilities in BigQuery.
+description: >-
+  [data-analytics] Leverages BigQuery's built-in machine learning and GenAI capabilities for advanced data analytics. Use when you need to write SQL queries that perform time-series forecasting, detect outliers, find key drivers, or leverage generative AI capabilities in BigQuery.
 license: Apache-2.0
 metadata:
   version: v1

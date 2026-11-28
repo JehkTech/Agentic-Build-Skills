@@ -1,6 +1,7 @@
 ---
 name: review
-description: Review code changes with the Bugbot or Security Review subagent.
+description: >-
+  [agent-workflow] Review code changes with the Bugbot or Security Review subagent.
 disable-model-invocation: true
 ---
 # Review

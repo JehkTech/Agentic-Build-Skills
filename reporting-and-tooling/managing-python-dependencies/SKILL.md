@@ -1,7 +1,7 @@
 ---
 name: managing-python-dependencies
 description: |
-  Ensures proper Python dependency management, avoiding global `pip install` and
+  [reporting-and-tooling] Ensures proper Python dependency management, avoiding global `pip install` and
   adhering to project-specific tooling.
 
   Use this skill if any of the following are true:

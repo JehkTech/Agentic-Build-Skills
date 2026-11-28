@@ -1,6 +1,7 @@
 ---
 name: automate
-description: Use this skill to create Cursor Automations.
+description: >-
+  [agent-workflow] Use this skill to create Cursor Automations.
 environments:
   - local
 ---

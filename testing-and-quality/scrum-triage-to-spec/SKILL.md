@@ -1,7 +1,7 @@
 ---
 name: scrum-triage-to-spec
 description: >-
-  Turn a VERIFIED ticket into a durable Playwright regression test in your E2E suite, so every
+  [testing-and-quality] Turn a VERIFIED ticket into a durable Playwright regression test in your E2E suite, so every
   triage leaves coverage behind instead of evaporating. Use this right after you have confirmed
   a ticket works (or is fixed) on the test environment — whenever the user says "add a spec for
   this", "capture this as a test", "turn this triage into a test case", "each triage should add

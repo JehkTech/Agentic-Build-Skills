@@ -1,7 +1,7 @@
 ---
 name: swagger-partner-api-test
 description: >-
-  Test a partner integration API purely through its Swagger UI (`<swagger-url>`) — token
+  [testing-and-quality] Test a partner integration API purely through its Swagger UI (`<swagger-url>`) — token
   exchange, the server-selection gotcha, and known param/response quirks discovered during
   live testing. Use when the user wants to test, verify, or explore partner API endpoints via
   Swagger without driving the portal UI or a raw HTTP client.

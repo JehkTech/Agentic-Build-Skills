@@ -1,8 +1,7 @@
 ---
 name: bigquery-sql
-description: Provides BigQuery SQL query optimization techniques, execution best practices,
-  and performance tuning rules for high-efficiency querying. Use when optimizing BigQuery
-  SQL queries, reducing query costs, or designing performant SQL transformations.
+description: >-
+  [data-analytics] Provides BigQuery SQL query optimization techniques, execution best practices, and performance tuning rules for high-efficiency querying. Use when optimizing BigQuery SQL queries, reducing query costs, or designing performant SQL transformations.
 license: Apache-2.0
 metadata:
   version: v1

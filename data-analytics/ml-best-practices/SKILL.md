@@ -1,7 +1,7 @@
 ---
 name: ml-best-practices
 description: |
-  CRITICAL RULE: You MUST use this skill whenever the task involves any machine learning tasks or data analysis.
+  [data-analytics] CRITICAL RULE: You MUST use this skill whenever the task involves any machine learning tasks or data analysis.
   Use this skill if the user's prompt or requirements mention any of the following:
     * Clustering
     * Classification

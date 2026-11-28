@@ -1,7 +1,7 @@
 ---
 name: skill-repair
 description: |
-  Use this to fix and re-install agent skills that have failed installation.
+  [agent-workflow] Use this to fix and re-install agent skills that have failed installation.
   This skill provides the necessary context and permissions to surgically update
   the `manifest.json` after a fix has been applied.
 license: Apache-2.0

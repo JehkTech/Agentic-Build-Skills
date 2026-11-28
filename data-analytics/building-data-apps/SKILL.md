@@ -1,7 +1,7 @@
 ---
 name: building-data-apps
 description: |
-  Build modern data apps, dashboards, and interactive reports using either
+  [data-analytics] Build modern data apps, dashboards, and interactive reports using either
   React + Vite or Streamlit. Includes optional Gemini Data Analytics chat
   integration for an AI powered "chat with your data" experience.
 

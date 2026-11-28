@@ -1,7 +1,7 @@
 ---
 name: portal-browser-test
 description: >-
-  Drive a live browser session against a multi-portal web app (admin/customer/provider style)
+  [testing-and-quality] Drive a live browser session against a multi-portal web app (admin/customer/provider style)
   to log in, explore a flow, or verify a fix — grounded in the selectors, flows, and known
   defects your team already captured instead of rediscovering them by hand. Use for ad-hoc,
   human-in-the-loop browser checks that may later become Playwright specs.

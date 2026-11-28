@@ -1,10 +1,7 @@
 ---
 name: dbt-bigquery
-description: Expert guidance for creating, modifying, and optimizing dbt pipelines
-  for BigQuery. Use this skill whenever user asks for generating or modifying a dbt
-  model or project. Activate this skill when the user - Creates, modifies, or troubleshoots
-  **dbt models or pipelines** - Needs to **optimize SQL** within a dbt project - Is
-  **setting up a new dbt project** or configuring existing one
+description: >-
+  [data-analytics] Expert guidance for creating, modifying, and optimizing dbt pipelines for BigQuery. Use this skill whenever user asks for generating or modifying a dbt model or project. Activate this skill when the user - Creates, modifies, or troubleshoots **dbt models or pipelines** - Needs to **optimize SQL** within a dbt project - Is **setting up a new dbt project** or configuring existing one
 license: Apache-2.0
 metadata:
   version: v5

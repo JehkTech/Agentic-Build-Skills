@@ -1,7 +1,7 @@
 ---
 name: accidental-data-loss-prevention
 description: |
-  **STOP AND VERIFY**: Before running any command or tool that results in irreversible data loss, you MUST obtain explicit user consent.
+  [cloud-and-governance] **STOP AND VERIFY**: Before running any command or tool that results in irreversible data loss, you MUST obtain explicit user consent.
   When in doubt, ask. It is better to wait for confirmation than to accidentally delete production data or critical project assets.
   Use this for:
   - SQL: DROP TABLE/VIEW/SCHEMA/DATABASE, TRUNCATE, or broad DELETE (missing WHERE or using 1=1).
