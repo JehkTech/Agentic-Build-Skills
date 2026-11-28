@@ -81,7 +81,7 @@ Pipelines, orchestration and compute on Google Cloud.
 
 Guardrails and operational checks for shared cloud environments.
 
-- **accidental-data-loss-prevention** — require explicit consent before irreversible deletes or destructive commands.
+- **accidental-data-loss-prevention** — require explicit consent before irreversible deletes or destructive commands. Bundles `scripts/ai-kill-switch.sh`, a consented wipe for all local AI-chat traces (see below).
 - **enforcing-resource-attribution** — make CLI commands carry the right project/resource attribution.
 - **gcloud-auth-verification** — identify and fix missing Google Cloud authentication.
 - **gcs-security-assessment** — assess GCS posture, SAIF alignment and risky buckets.
@@ -121,6 +121,45 @@ Restart the agent and check its skill list. The result must land at
 `~/.claude/skills/<skill-name>/SKILL.md`; the category folders exist only to make this repo
 browsable. Cursor-specific skills (`automate`, `create-hook`, `create-rule`,
 `create-subagent`) target Cursor's own configuration — follow the instructions inside them.
+
+## Local AI chat kill-switch
+
+`cloud-and-governance/accidental-data-loss-prevention/scripts/ai-kill-switch.sh` is a standalone
+companion to the data-loss-prevention skill. It permanently wipes every local AI-chat store on
+this machine while keeping credentials, settings, skills, plugins, bookmarks and saved passwords,
+so the tools stay usable.
+
+```bash
+mkdir -p ~/.local/bin
+cp cloud-and-governance/accidental-data-loss-prevention/scripts/ai-kill-switch.sh ~/.local/bin/ai-kill-switch
+chmod +x ~/.local/bin/ai-kill-switch
+echo "alias wipeai='$HOME/.local/bin/ai-kill-switch'" >> ~/.bashrc
+```
+
+Run `wipeai --dry-run` first to list targets without changing anything. A real run must be
+started from a standalone terminal, not from inside an AI agent or browser: it closes running
+agents/browsers, asks you to type `PURGE`, shreds the chat stores, signs browsers out, clears
+shell and clipboard history plus Trash, then prompts for `sudo` to run `fstrim` on `/`.
+
+### Platform and discovery
+
+This first version targets **Ubuntu 26.04 LTS (GNOME)** and `$HOME` paths only. It does **not**
+discover installs dynamically — it checks a fixed list of known locations: `~/.claude` and
+`~/.config/Claude` (Claude Code/Desktop), `~/.local/share/opencode` and
+`~/.config/ai.opencode.desktop`, `~/.config/Code` and `~/.copilot` (Copilot/VS Code), the Chrome,
+Brave and Chromium snap profiles, plus shell history, copyq clipboard history and Trash.
+`wipeai --dry-run` prints the exact paths it checks on your machine.
+
+Support for macOS, Windows and other Linux desktops is planned. Adding a platform means adding
+its path list to the script; the chat-store categories and the wipe/confirmation flow stay the
+same. Do not assume coverage on an unlisted OS until that platform profile exists.
+
+Environment overrides: `SHRED_PASSES` (default `2`) and `KEEP_SHELL_HISTORY=1` to scrub only
+AI-related shell-history lines instead of wiping the file.
+
+Cloud copies and other PCs are not affected; clearing sync metadata locally avoids re-seeding
+history. On an unencrypted ext4/NVMe disk, overwrite + TRIM is unrecoverable by normal recovery
+tools but is not a forensic guarantee — full-disk encryption is needed for that.
 
 ## Adding or moving a skill
 
